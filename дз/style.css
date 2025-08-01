@@ -1,0 +1,148 @@
+.strana{
+   
+      background-color: brown;
+    background-image: url(./img/фон.jpeg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1500px;
+    height: 1000px;
+    text-align: center;
+    object-fit: cover;
+    border: 5px solid black;
+    border-radius: 100px;
+    
+}
+.usa{
+    background-color: aqua;
+    background-image: url(./img/америка.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1500px;
+    height: 1000px;
+    border: 5px solid black;
+}
+.tex{
+    margin-top: 30%;
+}
+.am{
+    color: coral;
+    width: 98%;
+    height: 20%;
+    text-align: center;
+    
+    
+}
+.info{
+    font-family: 'Times New Roman', Times, serif;
+    color: green;
+    width: 22%;
+    margin-top: 20%;
+    background-color: aliceblue;
+    
+}
+.knop{
+    height: 100%;
+    width: 100px;
+  border-radius: 70px;
+  background-color: red;
+  color: white;
+
+}
+.kor{
+    background-color: blueviolet;
+    background-image: url(./img/корея.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1300px;
+    height: 1000px;
+    border: 5px solid black;
+    
+}
+.korea{
+    width: 50%;
+    text-align: center;}
+.texst{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: oblique;
+    color: yellow
+}
+.ket{
+    height: 10%;
+    width: 100px;
+  border-radius: 70px;
+  background-color: red;
+  color: white;
+
+}
+.rus{
+    background-color: bisque;
+    background-image: url(./img/москва.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1300px;
+    height: 1000px;
+    border: 9px solid yellow;
+}
+.russia{
+    text-align: center;
+    color: brown;
+}
+.r{
+    color: aqua;
+    font-style: unset;
+}
+.ket1{ color: red;
+    background-color: black;
+height: 10%;
+width: 100px;
+border-radius: 77px;
+}
+.fr{
+    background-color: darkslategrey;
+    background-image: url(./img/франция.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1300px;
+    height: 1000px;
+    border: 15px solid blue;
+}
+.fr1{
+    color: red;
+    text-align: center;
+    font-style: italic;
+}
+.fr2{
+    color: purple;
+    background-color: white;
+    font-family: 'Lucida Sans';
+    width: 60%;
+    height: 100px   
+}
+.fr3{
+    height: 11%;
+    width: 100px;
+  border-radius: 70px;
+  background-color: rgb(72, 0, 255);
+  color: white;
+}
+.flag{
+    width: 100px;
+    border-radius: 100%;
+    display: flex;
+    margin-left: 13%;
+    margin-top: 12px;
+    gap: 11%;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
